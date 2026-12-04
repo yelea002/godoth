@@ -1,0 +1,30 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796118803
+icon.svg::CompressedTexture2D::3507055783045763143::1795074575::1795825779::1::::<><><>0<>0<>b0ee8e6c6449bb207dcda4ea433766e1<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+node_2d.tscn::PackedScene::5062539423184670455::1795830680::0::1::::<><><>0<>0<><>::uid://nfeiccwbjxn4::::res://images/TileMap/Pikselmynt med dollartegn.png<>uid://bma1p5wxqo56e::::res://node_2d.gd<>uid://l0hc5yl4cu8m::::res://images/TileMap/Pixelkunst-fengsel med fliser og rekvisitter.webp<>uid://dho00cxcjca8k::::res://images/TileMap/Pixelkunst-fengsel med trapper og lamper.png<>uid://crea1v0t876nr::::res://Scenes/player.tscn
+node_2d.gd::GDScript::3230293846823174762::1796114111::0::1::::<>Node2D<><>0<>0<><>::
+area_2d.gd::GDScript::5990466370623266936::1795831133::0::1::::<>Area2D<><>0<>0<><>::
+::res://assets/::1795162799
+::res://assets/sounds/::1795825779
+applepay.mp3::AudioStreamMP3::2777257855959155707::1795163077::1795825779::1::::<><><>0<>0<>c971b914d1236f4315e0aaa91f270643<>res://.godot/imported/applepay.mp3-dbb762a16d0f09a4b7e2d0e0fa50af3c.mp3str::
+freesound_gamestudio-bar-increase-cartoon-funny-jump-384919.mp3::AudioStreamMP3::1979929778591809599::1795163031::1795825779::1::::<><><>0<>0<>9bed2c450813704070e134a690c4565d<>res://.godot/imported/freesound_gamestudio-bar-increase-cartoon-funny-jump-384919.mp3-746de309dc2aa8af19c649af606b0cfe.mp3str::
+gore-blood-guts-splatter-epic-stock-media-1-1-00-01.mp3::AudioStreamMP3::421970911617674117::1795163461::1795825779::1::::<><><>0<>0<>7fe7c6a719d0f22164836daf50008cbb<>res://.godot/imported/gore-blood-guts-splatter-epic-stock-media-1-1-00-01.mp3-ac684e52ba77a9b02e46e2f3e3240327.mp3str::
+::res://images/::1795829274
+::res://images/Player/::1795825779
+Pikselkunst-spriteark med Maduro-figur.png::CompressedTexture2D::1903367287761783927::1795682374::1795825779::1::::<><><>0<>0<>066178014560f48b34a5e17980c06ba6<>res://.godot/imported/Pikselkunst-spriteark med Maduro-figur.png-b9188f09169a7a4f13bd67c0ad4ed4de.ctex::
+Pixelkunst-figur med venezuelansk flagg.webp::CompressedTexture2D::6329244150451205728::1795682922::1795825779::1::::<><><>0<>0<>2c75a36c5906bc0161c7eab494aa5c0e<>res://.godot/imported/Pixelkunst-figur med venezuelansk flagg.webp-59304943bc4e4550a65b0724ea2a2ac5.ctex::
+::res://images/TileMap/::1796119491
+Innlimt 28.11.2026 kl. 2.27.55.png::CompressedTexture2D::5301253318283077523::1795829275::1795829277::1::::<><><>0<>0<>37991ce65cef0e7ccd84358578581a91<>res://.godot/imported/Innlimt 28.11.2026 kl. 2.27.55.png-5a96954d55a7df282edd1eb3acab2a8b.ctex::
+Pikselmynt med dollartegn.png::CompressedTexture2D::923034119524630475::1795688303::1795825779::1::::<><><>0<>0<>7260ae41db01fdf1a55fc4b8194cb5ef<>res://.godot/imported/Pikselmynt med dollartegn.png-75dedea3cf1089fe978ab71b46204470.ctex::
+Pixelkunst fengselsbane med flagg.png::CompressedTexture2D::5675394045632661248::1795687994::1795825779::1::::<><><>0<>0<>fe8ffcbeb4dcafd28308a081325b92db<>res://.godot/imported/Pixelkunst fengselsbane med flagg.png-20942f2fc7fc918eb07ce2ab19288d44.ctex::
+Pixelkunst Fengselsgang i Dunkelt Lys.png::CompressedTexture2D::2586584451471953957::1796119491::1796119491::1::::<><><>0<>0<>3c52c57f71b7dd354df6c326314d302b<>res://.godot/imported/Pixelkunst Fengselsgang i Dunkelt Lys.png-afeb48332eb6d6bccb23c5e37309056e.ctex::
+Pixelkunst-fengsel med fliser og rekvisitter.webp::CompressedTexture2D::824116927721482238::1795684397::1795825779::1::::<><><>0<>0<>bc9efa67c6a9cce6af154277fb1c8866<>res://.godot/imported/Pixelkunst-fengsel med fliser og rekvisitter.webp-cf0a39b3089e9c726a707fb12b10bafd.ctex::
+Pixelkunst-fengsel med trapper og lamper.png::CompressedTexture2D::7681047955449330188::1795827210::1795827210::1::::<><><>0<>0<>9af0784eae32a7aaad0db042a5b0e3fd<>res://.godot/imported/Pixelkunst-fengsel med trapper og lamper.png-06a54e74df1322158ec961cfffc9a480.ctex::
+::res://Scenes/::1796119138
+level_root.tscn::PackedScene::8910401832197757277::1796118831::0::1::::<><><>0<>0<><>::uid://cm4g57273ib3e::::res://images/TileMap/Pixelkunst fengselsbane med flagg.png<>uid://nfeiccwbjxn4::::res://images/TileMap/Pikselmynt med dollartegn.png<>uid://crea1v0t876nr::::res://Scenes/player.tscn<>uid://l0hc5yl4cu8m::::res://images/TileMap/Pixelkunst-fengsel med fliser og rekvisitter.webp
+main.tscn::PackedScene::6359184281161179973::1796118900::0::1::::<><><>0<>0<><>::uid://crea1v0t876nr::::res://Scenes/player.tscn<>uid://dy7jas5vqxbll::::res://Scenes/level_root.tscn<>uid://chr74q8kj87lf::::res://images/TileMap/Innlimt 28.11.2026 kl. 2.27.55.png<>uid://6a8rglauyy3l::::res://Scenes/door.gd
+player.tscn::PackedScene::5974356793409648631::1795164126::0::1::::<><><>0<>0<><>::uid://d3qoqsu7h5me6::::res://scripts/player.gd<>uid://cwf6yx1e8r7jw::::res://images/Player/Pixelkunst-figur med venezuelansk flagg.webp<>uid://3hdfih8av4rb::::res://assets/sounds/freesound_gamestudio-bar-increase-cartoon-funny-jump-384919.mp3
+node_2d.tscn::PackedScene::5079432107802250260::1796119138::0::1::::<><><>0<>0<><>::uid://chr74q8kj87lf::::res://images/TileMap/Innlimt 28.11.2026 kl. 2.27.55.png<>uid://nfeiccwbjxn4::::res://images/TileMap/Pikselmynt med dollartegn.png<>uid://l0hc5yl4cu8m::::res://images/TileMap/Pixelkunst-fengsel med fliser og rekvisitter.webp<>uid://dho00cxcjca8k::::res://images/TileMap/Pixelkunst-fengsel med trapper og lamper.png<>uid://crea1v0t876nr::::res://Scenes/player.tscn<>uid://6a8rglauyy3l::::res://Scenes/door.gd
+door.gd::GDScript::2177888504197328611::1796118694::0::1::::<>Area2D<><>0<>0<><>::
+::res://scripts/::1796112776
+player.gd::GDScript::9158459305391247159::1796112776::0::1::::<>CharacterBody2D<><>0<>0<><>::

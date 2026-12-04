@@ -1,0 +1,8 @@
+res://Scenes/level_root.tscn
+res://Scenes/main.tscn
+res://node_2d.tscn
+res://area_2d.gd
+res://node_2d.gd
+res://Scenes/node_2d.tscn
+res://scripts/player.gd
+res://Scenes/door.gd
