@@ -34,8 +34,8 @@ scale = Vector2(0.7199995, 1)
 shape = SubResource("RectangleShape2D_jjvhh")
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D2" unique_id=1353375106]
-position = Vector2(-55.44669, 30.806688)
-scale = Vector2(0.8718344, 0.78271407)
+position = Vector2(-50.972336, 36.504696)
+scale = Vector2(0.720002, 0.76144093)
 texture = ExtResource("3_8gbba")
 
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]

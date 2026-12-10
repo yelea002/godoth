@@ -6,3 +6,4 @@ res://node_2d.gd
 res://Scenes/node_2d.tscn
 res://scripts/player.gd
 res://Scenes/door.gd
+res://brb.gd
